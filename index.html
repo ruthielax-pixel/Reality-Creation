@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>אני עתידי — יצירת מציאות</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand">אני עתידי</div>
+        <button id="resetBtn" class="ghost-btn" type="button">אפס הכל</button>
+      </header>
+
+      <main class="container">
+        <section class="hero card">
+          <div class="hero-copy">
+            <p class="eyebrow">התמונה הגדולה של המציאות שלי</p>
+            <h1>אני בונה את חיי דרך דימוי ברור, קונקרטי וממשי.</h1>
+            <p class="lead">
+              אחרי שהכרנו את האני העתידי, הגיע הזמן לפרוט את התמונה הגדולה לפרטים.
+              המטרה היא ליצור מציאות ברורה, מוחשית ומפורטת של החיים שאליהם אני מכוונת.
+            </p>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="glass-panel">
+              <span>העתיד שאני בוחרת</span>
+              <strong>כבר נבנה עכשיו</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="card intro-card">
+          <h2>המשפטים שאני בונה</h2>
+          <p class="intro-copy">
+            במקום לומר: <strong>אני רוצה להיות רזה יותר</strong> — אני כותבת: <strong>אני שוקלת X ק"ג.</strong>
+          </p>
+          <p class="intro-copy">
+            במקום לומר: <strong>אני רוצה בית משלי</strong> — אני כותבת: <strong>אני גרה בבית שרכשתי והוא רשום על שמי.</strong>
+          </p>
+          <p class="intro-copy last">
+            במקום לומר: <strong>אני רוצה זוגיות טובה</strong> — אני כותבת: <strong>אני נמצאת בזוגיות בריאה, טובה ואוהבת.</strong>
+          </p>
+        </section>
+
+        <section class="card form-card">
+          <h2>משפטים יומיים לשמירה ושינון תיאור המציאות שלי בלשון הווה</h2>
+          <div class="fields-grid">
+            <div class="field-group">
+              <label for="home">בית ומגורים</label>
+              <textarea data-key="home" id="home" rows="2" placeholder="אני גר/ה..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="relationship">זוגיות ומשפחה</label>
+              <textarea data-key="relationship" id="relationship" rows="2" placeholder="אני נמצא/ת בקשר..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="health">גוף ובריאות</label>
+              <textarea data-key="health" id="health" rows="2" placeholder="אני מרגיש/ה..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="career">עבודה וקריירה</label>
+              <textarea data-key="career" id="career" rows="2" placeholder="אני עובדת/עובד..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="money">כסף וביטחון כלכלי</label>
+              <textarea data-key="money" id="money" rows="2" placeholder="ההכנסה שלי היא..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="social">חברים וסביבה חברתית</label>
+              <textarea data-key="social" id="social" rows="2" placeholder="אני מוקף/ת..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="boundaries">גבולות ומערכות יחסים</label>
+              <textarea data-key="boundaries" id="boundaries" rows="2" placeholder="אני..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="leisure">פנאי והנאה</label>
+              <textarea data-key="leisure" id="leisure" rows="2" placeholder="אני..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="purpose">משמעות ותרומה</label>
+              <textarea data-key="purpose" id="purpose" rows="2" placeholder="אני..."></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="innerLife">החיים הפנימיים שלי</label>
+              <textarea data-key="innerLife" id="innerLife" rows="2" placeholder="אני מרגיש/ה..."></textarea>
+            </div>
+          </div>
+        </section>
+
+        <section class="card summary-card">
+          <h2>סיכום התרגיל</h2>
+          <div id="summary" class="summary-output">
+            אני בונה את המציאות שלי, שורה אחר שורה, יום אחר יום.
+          </div>
+          <div class="actions">
+            <button id="saveBtn" class="ghost-btn" type="button">שמור</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
